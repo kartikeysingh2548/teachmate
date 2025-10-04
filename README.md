@@ -49,9 +49,7 @@ This process prepares the database with the required tables and sample data.
     node setupDatabase.js
     ```
 3.  **Add Sample Data:** In the same terminal, run these two scripts to add the initial data:
-    ```bash
-    node addEmails.js
-    ```
+    
     ```bash
     node addCourses.js
     ```
@@ -73,7 +71,5 @@ This command starts the backend server.
 
 ---
 ## Sample Login Credentials
-After setting up, you must first **Sign Up** using the emails below to create the accounts.
+After setting up, you must first **Sign Up** using an email of your choice to create the accounts.
 
-* **Student Email:** `student.one@college.edu`
-* **Teacher Email:** `teacher.one@college.edu`
